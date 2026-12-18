@@ -9,8 +9,8 @@ const Experience = () => {
         {/* Left Column: Headline */}
         <div className="flex flex-col justify-start max-w-xl">
           <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light leading-[1.1] tracking-tight text-[#f4f4f4]/80 hoverable">
-            I craft websites <br />
-            with a <span className="font-serif italic font-medium text-[#f4f4f4]">great attention</span> to details.
+            I architect scalable <br />
+            <span className="font-serif italic font-medium text-[#f4f4f4]">real-time</span> web &amp; mobile systems.
           </h2>
         </div>
 
@@ -20,39 +20,31 @@ const Experience = () => {
           {/* Bio & Tech */}
           <div className="mb-12 md:mb-16 lg:mb-24 space-y-6 md:space-y-8 max-w-xl">
             <p className="text-base sm:text-lg md:text-xl leading-relaxed opacity-90">
-              I have experience in full-stack development, specializing in the MERN stack.
-              I love working on scalable UI components, smooth animations, and optimizing data flow.
+              Full-Stack Developer with 1.5 years of experience architecting, building, and deploying scalable web and cross-platform mobile applications—driving ~25% lower API latency, ~99% real-time uptime, and ~40% fewer deployment errors.
             </p>
             
             <p className="text-base sm:text-lg md:text-xl leading-relaxed opacity-90">
-              Technologies I commonly use: React, Next.js, TypeScript, Node.js, React Native, Expo, Socket.IO, MongoDB, Redis, Figma, AWS, OAuth, Ollama, TailwindCSS.
+              Core stack: JavaScript, TypeScript, Python, React.js, Next.js, React Native, Expo, Node.js, Express.js, Socket.IO, Tailwind CSS, MongoDB, Redis, AWS, Docker, Docker Compose, Nginx, OAuth, Ollama, Git &amp; GitHub.
             </p>
           </div>
 
           {/* Experience List */}
           <div className="w-full">
-            {/* List Item 1 */}
-            <div className="border-t border-[#333333] hover:border-black cursor-none transition-colors py-6 flex justify-between items-center text-base md:text-lg font-medium group hoverable">
-              <span className="w-1/3 group-hover:pl-2 transition-all duration-300">Xplocode Infotech</span>
-              {/*<span className="opacity-60">Full Stack Intern</span>*/}
-              <span className="w-1/3 text-right">2025 - 2026</span>
+            {/* List Item 1 - Current */}
+            <div className="border-t border-[#333333] hover:border-white/40 cursor-none transition-colors py-6 flex justify-between items-center gap-4 text-sm sm:text-base md:text-lg font-medium group hoverable">
+              <span className="w-1/3 group-hover:pl-2 transition-all duration-300">TACSS</span>
+              <span className="w-1/3 text-center opacity-60 font-normal">Senior Developer - Technical</span>
+              <span className="w-1/3 text-right">Mar 2026 - Present</span>
             </div>
-            <div className="border-t border-[#333333] hover:border-black cursor-none transition-colors py-6 flex justify-between items-center text-base md:text-lg font-medium group hoverable">
-              <span className="w-1/3 group-hover:pl-2 transition-all duration-300">Trustem (HALT-O)</span>
-              {/*<span className="opacity-60">Full Stack Intern</span>*/}
-              <span className="w-1/3 text-right">2026 - Present</span>
+            {/* List Item 2 */}
+            <div className="border-t border-[#333333] hover:border-white/40 cursor-none transition-colors py-6 flex justify-between items-center gap-4 text-sm sm:text-base md:text-lg font-medium group hoverable">
+              <span className="w-1/3 group-hover:pl-2 transition-all duration-300">Xplocode Infotech</span>
+              <span className="w-1/3 text-center opacity-60 font-normal">Software Developer</span>
+              <span className="w-1/3 text-right">Jun 2025 - Feb 2026</span>
             </div>
             
             {/* Divider */}
             <div className="border-t border-[#333333]" />
-
-            {/* Placeholder for more (using Freelance/Projects based on typical portfolio structure if user only has 1 job) */}
-            {/* <div className="border-b border-[#333333] transition-colors py-6 flex justify-between items-center text-base md:text-lg font-medium group cursor-none hoverable hover:bg-black/5">
-                <span className="w-1/3 group-hover:pl-2 transition-all duration-300">Freelance</span>
-                <span className="opacity-60">Web Developer</span>
-                <span className="w-1/3 text-right">Today</span>
-            </div> */}
-
           </div>
 
         </div>

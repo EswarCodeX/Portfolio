@@ -21,11 +21,14 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    const savedMode = localStorage.getItem('darkMode');
-    if (savedMode) {
-      setDarkMode(JSON.parse(savedMode));
-    }
-    setMounted(true);
+    const rafId = requestAnimationFrame(() => {
+      const savedMode = localStorage.getItem('darkMode');
+      if (savedMode) {
+        setDarkMode(JSON.parse(savedMode));
+      }
+      setMounted(true);
+    });
+    return () => cancelAnimationFrame(rafId);
   }, []);
 
   useEffect(() => {

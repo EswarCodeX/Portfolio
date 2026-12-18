@@ -5,10 +5,45 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import items from "../data/items";
+import { useSmoothScroll } from "../context/SmoothScrollContext";
 
 export default function Project() {
   const router = useRouter();
+  const lenis = useSmoothScroll();
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+
+  // Restore scroll position when returning from a project detail page
+  useEffect(() => {
+    const savedScroll = sessionStorage.getItem("portfolio_scroll_y");
+    if (!savedScroll) return;
+
+    const targetY = Number(savedScroll);
+    if (Number.isNaN(targetY)) {
+      sessionStorage.removeItem("portfolio_scroll_y");
+      return;
+    }
+
+    const restore = () => {
+      if (lenis) {
+        lenis.resize();
+        lenis.scrollTo(targetY, { immediate: true, force: true });
+      }
+      window.scrollTo(0, targetY);
+    };
+
+    const rafId = requestAnimationFrame(() => {
+      restore();
+    });
+    const timerId = setTimeout(() => {
+      restore();
+      sessionStorage.removeItem("portfolio_scroll_y");
+    }, 80);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      clearTimeout(timerId);
+    };
+  }, [lenis]);
 
   // 1. Core Position Values
   const mouseX = useMotionValue(0);
@@ -94,6 +129,9 @@ export default function Project() {
                   hoverText.classList.remove("opacity-100");
                 }
                 
+                // Save current scroll position so returning from project detail restores it
+                sessionStorage.setItem("portfolio_scroll_y", String(window.scrollY));
+
                 // Trigger page transition
                 window.dispatchEvent(new CustomEvent('pageTransitionStart'));
                 
@@ -112,7 +150,7 @@ export default function Project() {
                   {item.title}
                 </h3>
                 <span className="text-lg font-mono opacity-20 uppercase tracking-widest group-hover:opacity-100 transition-opacity">
-                  {"0" + (index + 1)}
+                  {String(index + 1).padStart(2, "0")}
                 </span>
               </div>
             </Link>

@@ -21,8 +21,15 @@ const dotGothic = DotGothic16({
 });
 
 export const metadata: Metadata = {
-  title: "mrE.",
-  description: "Fullstack Developer Portfolio",
+  title: "Eswar Karthik R M | Full-Stack Developer",
+  description:
+    "Full-Stack Developer with 1.5+ years of experience building scalable web, mobile (React Native/Expo), and real-time systems with Next.js, Node.js, Redis, Docker, and AWS.",
+  openGraph: {
+    title: "Eswar Karthik R M | Full-Stack Developer",
+    description:
+      "Full-Stack Developer with 1.5+ years of experience architecting scalable web, mobile, and real-time applications.",
+    type: "website",
+  },
   icons: {
     icon: "/profile.png",
   },

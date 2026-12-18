@@ -161,7 +161,7 @@ export default function Cursor() {
           opacity: isContactHover ? 0 : 1,
           scale: isClicked ? 1.5 : (isInteractiveHover ? 1.5 : 1),
           backgroundColor: isInteractiveHover ? "rgba(255, 255, 255, 1)" : "rgba(255, 255, 255, 0)",
-          mixBlendMode: isInteractiveHover ? "difference" : "normal" as any,
+          mixBlendMode: (isInteractiveHover ? "difference" : "normal") as React.CSSProperties["mixBlendMode"],
         }}
         transition={{
           duration: 0.3,

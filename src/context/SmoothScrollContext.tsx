@@ -18,7 +18,9 @@ export const SmoothScrollProvider = ({ children }: { children: ReactNode }) => {
       easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
     });
 
-    setLenis(lenisInstance);
+    const rafId = requestAnimationFrame(() => {
+      setLenis(lenisInstance);
+    });
     lenisInstance.on('scroll', ScrollTrigger.update);
 
     const update = (time: number) => {
@@ -29,6 +31,7 @@ export const SmoothScrollProvider = ({ children }: { children: ReactNode }) => {
     gsap.ticker.lagSmoothing(0);
 
     return () => {
+      cancelAnimationFrame(rafId);
       gsap.ticker.remove(update);
       lenisInstance.destroy();
       setLenis(null);

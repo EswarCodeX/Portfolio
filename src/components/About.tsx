@@ -71,7 +71,7 @@ export default function About() {
             data-aos="fade-right"
             data-aos-duration="1300"
           >
-            I'm deeply passionate about Front-End development and interface
+            I&apos;m deeply passionate about Front-End development and interface
             design, with a strong eye for alignment, spacing, colors, and visual
             consistency. My experience has made me highly detail-oriented when
             it comes to crafting seamless user experiences. I work on projects

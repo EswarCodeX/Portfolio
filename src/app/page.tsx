@@ -1,6 +1,5 @@
 import Body from "@/components/Body";
 import Project from "@/components/Project";
-import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Experience from "@/components/Experience";
 import Footer from "@/components/Footer";

@@ -5,13 +5,19 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { ProjectItem } from "@/data/items";
+import { useSmoothScroll } from "@/context/SmoothScrollContext";
 
 export default function ProjectDetailClient({ project }: { project: ProjectItem }) {
   const router = useRouter();
+  const lenis = useSmoothScroll();
 
   React.useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+    if (lenis) {
+      lenis.scrollTo(0, { immediate: true });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [lenis]);
 
   const handleBackClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
@@ -35,9 +41,9 @@ export default function ProjectDetailClient({ project }: { project: ProjectItem 
     // Trigger page transition
     window.dispatchEvent(new CustomEvent('pageTransitionStart'));
     
-    // Navigate after a short delay
+    // Navigate after a short delay without resetting scroll to top
     setTimeout(() => {
-      router.push("/");
+      router.push("/", { scroll: false });
     }, 450);
   };
 
@@ -103,7 +109,7 @@ export default function ProjectDetailClient({ project }: { project: ProjectItem 
             transition={{ duration: 0.8, delay: 0.2 }}
             className="flex flex-wrap gap-3 md:gap-4 pt-4 md:pt-8"
           >
-            {[project.li1, project.li2, project.li3, project.li4].map((tech, idx) => (
+            {[project.li1, project.li2, project.li3, project.li4].filter(Boolean).map((tech, idx) => (
               <span key={idx} className="px-4 py-1.5 md:px-6 md:py-2 border border-white/10 rounded-full text-xs md:text-sm font-mono opacity-60">
                 {tech}
               </span>
@@ -145,6 +151,33 @@ export default function ProjectDetailClient({ project }: { project: ProjectItem 
                   <span className="text-sm md:text-base">Source Code</span>
                   <span className="group-hover:translate-x-1 transition-transform opacity-50">↗</span>
                 </a>
+              )}
+
+              {project.preview === "#" && project.link === "#" ? (
+                <div className="p-4 rounded-xl border border-white/10 bg-white/[0.03] space-y-2">
+                  <div className="flex items-center gap-2">
+                    <span className="w-2 h-2 rounded-full bg-amber-400/80" />
+                    <span className="text-xs uppercase tracking-widest font-semibold text-white/80">
+                      Confidential Client Project
+                    </span>
+                  </div>
+                  <p className="text-xs md:text-sm leading-relaxed text-white/50">
+                    Due to client confidentiality agreements, the live URL and source repository are private. Architecture and demo walkthroughs are available upon request.
+                  </p>
+                </div>
+              ) : (
+                <>
+                  {project.link === "#" && (
+                    <p className="text-xs text-white/40 pt-1">
+                      Source repository is private under client NDA.
+                    </p>
+                  )}
+                  {project.preview === "#" && (
+                    <p className="text-xs text-white/40 pt-1">
+                      Live deployment is restricted to internal / client access.
+                    </p>
+                  )}
+                </>
               )}
             </div>
           </motion.div>

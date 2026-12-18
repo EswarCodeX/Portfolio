@@ -47,7 +47,15 @@ export default function Contact() {
   );
 }
 
-function ContactCard({ contact }: { contact: any }) {
+interface ContactLink {
+  id: string;
+  name: string;
+  handle: string;
+  link: string;
+  gridClass: string;
+}
+
+function ContactCard({ contact }: { contact: ContactLink }) {
   const [isHovered, setIsHovered] = useState(false);
   const cardRef = useRef<HTMLAnchorElement>(null);
 

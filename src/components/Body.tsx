@@ -1,12 +1,10 @@
 "use client";
 import React, { useState, useEffect } from "react";
-import { useTheme } from "../context/ThemeContext";
 // import { Typewriter } from "react-simple-typewriter";
 import { useSmoothScroll } from "../context/SmoothScrollContext";
 
 export default function Body() {
   const [, setActiveSection] = useState("home");
-  const { darkMode } = useTheme();
   const lenis = useSmoothScroll();
   const [time, setTime] = useState("");
 
@@ -79,11 +77,16 @@ export default function Body() {
       </div>
 
       {/* Big Center Text */}
-      <h1 className="font-bold text-[40px] sm:text-[80px] md:text-[120px] lg:text-[160px] leading-[0.9] absolute left-6 sm:left-8 md:left-12 top-1/2 -translate-y-1/2 ">
-        FULLSTACK
-        <br />
-        <span className="ml-8 sm:ml-10">DEVELOPER</span>
-      </h1>
+      <div className="absolute left-6 sm:left-8 md:left-12 top-1/2 -translate-y-1/2">
+        <h1 className="font-bold text-[40px] sm:text-[80px] md:text-[120px] lg:text-[160px] leading-[0.9]">
+          FULLSTACK
+          <br />
+          <span className="ml-8 sm:ml-10">DEVELOPER</span>
+        </h1>
+        <p className="mt-4 sm:mt-6 ml-1 sm:ml-10 text-xs sm:text-sm md:text-base tracking-[0.25em] uppercase text-[#f4f4f4]/60 font-man">
+          1.5+ Yrs • Web, Mobile &amp; Real-Time Systems
+        </p>
+      </div>
 
       {/* Bottom-left scroll indicator */}
       <div
