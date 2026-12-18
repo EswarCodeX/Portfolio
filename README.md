@@ -1,105 +1,100 @@
-# ⚡ mrE. — Fullstack Developer Portfolio
+# ⚡ Eswar Karthik R M (`mrE.`) — Full-Stack Developer Portfolio
 
-A premium, high-performance portfolio website built with **Next.js 16**, **TypeScript**, and **GSAP**. This site showcases my journey as a developer, featuring smooth transitions, immersive animations, and a seamless user experience.
+A high-performance developer portfolio built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS 4**, **Framer Motion**, **GSAP**, and **Lenis**. Showcasing **1.5+ years** of production experience across scalable web applications, cross-platform mobile apps, real-time systems, and containerized cloud deployments.
 
-![Portfolio Preview](public/profile.png)
+🌐 **Live Site:** [mre-portfolio.vercel.app](https://mre-portfolio.vercel.app)
+
+---
 
 ## 👨‍💻 About Me
 
-**Eswar Karthik R M** — Fullstack Developer based in Tamil Nadu, India.
-
-I have experience in full-stack development, specializing in the **MERN stack**. I love working on scalable UI components, smooth animations, and optimizing data flow. Currently building production-grade applications with React, Express.js, MongoDB, Redis, and Socket.IO.
+**Eswar Karthik R M** — Full-Stack Developer with **1.5 years of experience** architecting, building, and deploying scalable web and mobile applications. Focused on end-to-end product delivery, real-time system architecture, API security, and containerized cloud deployments with measurable performance impact.
 
 - 🎓 **B.Tech in Computer Science and Business Systems** — Sethu Institute of Technology, Kariapatti, Madurai (2021–2025)
-- 📧 rmeswarkarthik.csbs@gmail.com
-- 🌐 [mre-portfolio.vercel.app](https://mre-portfolio.vercel.app)
+- 📧 **Email:** [rmeswarkarthik.csbs@gmail.com](mailto:rmeswarkarthik.csbs@gmail.com)
+- 💼 **LinkedIn:** [eswar-karthik-r-m](https://www.linkedin.com/in/eswar-karthik-r-m/)
+- 🐙 **GitHub:** [@EswarCodeX](https://github.com/EswarCodeX)
 
-## 💼 Experience
+---
+
+## 💼 Work Experience
 
 | Company | Role | Period | Location |
 | :--- | :--- | :--- | :--- |
-| **Trustem (HALT-O)** | Fullstack Developer | Mar 2026 – Present | Chennai, TN |
-| **Xplocode Infotech** | Fullstack Developer | Jun 2025 – Feb 2026 | Madurai, TN |
+| **TACSS** | Senior Developer - Technical | Mar 2026 – Present | Chennai, TN |
+| **Xplocode Infotech** | Software Developer | Jun 2025 – Feb 2026 | Madurai, TN |
 
-**At Trustem (HALT-O):**
-- Developed full-stack features using React, Express.js, MongoDB, Redis, and Socket.IO
-- Built Expo-based Android applications for sales operators and delivery drivers
-- Deployed the application stack using Docker, Docker Compose, and Nginx
+### Highlights
+- **TACSS (`Mar 2026 – Present`):**
+  - Architected full-stack modules using **React, Express.js, MongoDB, and Redis**, reducing API latency by **~25%**.
+  - Owned end-to-end development of cross-platform Android apps (**React Native / Expo**) for field operations & sales teams, cutting manual order tracking by **~30%**.
+  - Built a digitized slot-tracking & access-logging system, lowering check-in delays by **~20%**.
+  - Implemented **Redis** caching and **Socket.IO** event streams for **~99% real-time uptime** across web and mobile clients.
+  - Containerized multi-service stacks with **Docker, Docker Compose, and Nginx**, reducing deployment errors by **~40%**.
+- **Xplocode Infotech (`Jun 2025 – Feb 2026`):**
+  - Delivered responsive client-facing platforms using **Next.js, TypeScript, and Tailwind CSS**, improving load speeds by **~25%**.
+  - Built reusable UI component libraries (**~20%** faster frontend turnaround) and implemented **OAuth / RBAC** workflows (**~35%** lower unauthorized access risk).
+  - Managed **AWS** production deployments and integrated **Ollama** for local LLM inference across 3 internal prototypes.
 
-**At Xplocode Infotech:**
-- Implemented OAuth-based authentication for secure access to application features
-- Deployed applications using AWS and assisted with debugging and production deployment workflows
-- Explored Ollama for local LLM integration in internal prototypes
-
-## ✨ Key Features
-
-- 🚀 **Buttery Smooth Scrolling** — Powered by [Lenis](https://github.com/darkroomengineering/lenis) for a refined scrolling experience
-- 🎨 **Modern Animations** — Deep integration of **GSAP** and **Framer Motion** for micro-interactions and page transitions
-- 🌗 **Dynamic Theme System** — Seamless switching between Light and Dark modes with custom design tokens
-- 🖱️ **Interactive Custom Cursor** — A reactive cursor that changes state based on hovered elements
-- 📱 **Fully Responsive** — Optimized for all devices, from desktop to mobile
-- 🎭 **Page Transitions** — Custom SVG-based transitions for a cinematic feel
-
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | JavaScript, TypeScript, Python |
-| **Frontend** | React.js, Next.js, HTML5, CSS3, Tailwind CSS |
-| **Mobile** | React Native, Expo |
-| **Backend** | Node.js, Express.js, REST APIs, Socket.IO |
-| **Database** | MongoDB, Redis |
-| **Cloud & Deployment** | AWS, Docker, Nginx |
-| **Animations** | GSAP, Framer Motion, AOS |
-| **Tools** | Git, GitHub, Figma |
+---
 
 ## 📂 Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Xplocode Official](https://xplocode.com/)** | Corporate website with optimized SEO and reusable UI components | Next.js, Tailwind, SEO |
-| **[Inout Designs](https://inoutdesigns.vercel.app/)** | Responsive portfolio for an interior design & architecture studio | Next.js, TypeScript, Figma |
-| **[AravindVK](https://aravindvk.vercel.app/)** | Personalized portfolio for a professional magician with smooth animations | Next.js, Tailwind, Email.js |
-| **Maithanam** | Turf booking app with real-time slot availability | React Native, Next.js, PWA |
-| **[Travel Tro](https://travel-tro.vercel.app/)** | Madurai bus route information system for commuters | React, Tailwind, JavaScript |
-| **[Eswar International](https://eswarinternational.netlify.app/)** | Fruit & garland export company portfolio with modern aesthetics | React, Tailwind, Figma |
-| **AI-Qads** | Intelligent document insight extraction & summarization system | React, Ollama, Tailwind |
-| **[Tesla Clone](https://classy-gumdrop-968be0.netlify.app/)** | High-fidelity recreation of the Tesla UI/UX | React, Tailwind, JavaScript |
+| **[HALT-O](https://halt-o.com/)** | Real-time production platform with Redis caching, Socket.IO streams, and Docker/Nginx stack | React, Express.js, Redis, Docker |
+| **Vehicle Parking Management** | Digitized slot-tracking & access-logging system with real-time sync *(Confidential Client Project)* | React, Socket.IO, MongoDB, Redis |
+| **Tea Tom** | Cross-platform Android mobile app for bakery field operations & sales *(Confidential Client Project)* | React Native, Expo, Express.js, Socket.IO |
+| **[Xplocode Official](https://xplocode.com/)** | Responsive corporate website with optimized performance and SEO | Next.js, Tailwind CSS, TypeScript, SEO |
+| **[Inout Designs](https://inoutdesigns.vercel.app/)** | Modern architectural & interior design portfolio platform | Next.js, TypeScript, UI/UX, Figma |
+| **[AravindVK](https://aravindvk.vercel.app/)** | Personalized responsive portfolio with smooth animations | Next.js, Tailwind CSS, Email.js |
+| **Maithanam** | Android turf booking app with real-time slot availability | React Native, Next.js, Tailwind CSS, PWA |
+| **[Travel Tro](https://travel-tro.vercel.app/)** | Real-time & static bus route system for Madurai commuters | React, Tailwind CSS, JavaScript |
+| **[Eswar International](https://eswarinternational.netlify.app/)** | Responsive portfolio for a fruit & garland export company | React, Tailwind CSS, JavaScript, Figma |
+| **AI-Qads** | Document insight extraction, summarization, and Q&A system | React, Tailwind CSS, JavaScript, Ollama |
+
+---
+
+## ✨ Site Features
+
+- 🚀 **Smooth Scrolling & Scroll Restoration** — Powered by **Lenis** with seamless scroll-position restoration when returning from `/projects/[id]` detail pages.
+- 🎨 **Motion & Micro-Interactions** — **Framer Motion** hover image previews, marquee contact cards, **GSAP**, and custom page transitions.
+- 🖱️ **Interactive Custom Cursor** — Reactive cursor states across links, project rows, and contact cards.
+- 🔒 **Confidential Project Support** — Clean client-NDA status notices on project detail pages when live URLs or repositories are private.
+- 📄 **Direct Resume Access** — One-click access to the latest [EswarResume.pdf](public/EswarResume.pdf).
+
+---
+
+## 🛠️ Tech Stack (Portfolio Site)
+
+- **Framework:** Next.js 16 (App Router, Turbopack, Static Site Generation)
+- **UI & Styling:** React 19, TypeScript 5, Tailwind CSS 4
+- **Animations:** Framer Motion, GSAP, Lenis, AOS
+- **Runtime & Tooling:** Bun, ESLint
+
+---
 
 ## 🚀 Getting Started
 
-> **Prerequisites:** [Bun](https://bun.sh/) runtime installed on your machine.
+> **Prerequisite:** [Bun](https://bun.sh/) installed.
 
-### 1. Clone the repository
 ```bash
+# 1. Clone the repository
 git clone https://github.com/EswarCodeX/Portfolio.git
 cd Portfolio
-```
 
-### 2. Install dependencies
-```bash
+# 2. Install dependencies
 bun install
-```
 
-### 3. Run the development server
-```bash
+# 3. Start the development server
 bun dev
-```
 
-### 4. Build for production
-```bash
+# 4. Lint & build for production
+bun run lint
 bun run build
 bun start
 ```
 
-## 📬 Contact
-
-Let's build something amazing together!
-
-- **LinkedIn:** [eswar-karthik-r-m](https://www.linkedin.com/in/eswar-karthik-r-m/)
-- **GitHub:** [@EswarCodeX](https://github.com/EswarCodeX)
-- **Email:** [rmeswarkarthik.csbs@gmail.com](mailto:rmeswarkarthik.csbs@gmail.com)
-- **Portfolio:** [mre-portfolio.vercel.app](https://mre-portfolio.vercel.app)
-
 ---
-Created by Eswar Karthik ✌️
+
+Created by **Eswar Karthik R M** ✌️
