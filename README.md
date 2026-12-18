@@ -1,8 +1,8 @@
-# ⚡ Eswar Karthik R M (`mrE.`) — Full-Stack Developer Portfolio
+# ⚡ mrE. — Fullstack Developer Portfolio
 
 A high-performance developer portfolio built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS 4**, **Framer Motion**, **GSAP**, and **Lenis**. Showcasing **1.5+ years** of production experience across scalable web applications, cross-platform mobile apps, real-time systems, and containerized cloud deployments.
 
-🌐 **Live Site:** [mre-portfolio.vercel.app](https://mre-portfolio.vercel.app)
+![Portfolio Preview](public/profile.png)
 
 ---
 
@@ -76,7 +76,7 @@ A high-performance developer portfolio built with **Next.js 16**, **React 19**, 
 
 ## 🚀 Getting Started
 
-> **Prerequisite:** [Bun](https://bun.sh/) installed.
+> **Prerequisites:** [Bun](https://bun.sh/) runtime installed on your machine.
 
 ```bash
 # 1. Clone the repository
@@ -97,4 +97,4 @@ bun start
 
 ---
 
-Created by **Eswar Karthik R M** ✌️
+Created by **Eswar Karthik** ✌️
